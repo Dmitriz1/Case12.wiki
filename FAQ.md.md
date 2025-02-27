@@ -74,7 +74,7 @@ git pull origin main
    ```
 2. Откройте GitHub и создайте Pull Request.
 
-Подробнее о работе с Git можно прочитать в [Git_Workflow.md](./Git_Workflow.md).
+Подробнее о работе с Git можно прочитать в [Git.md](./Git.md).
 
 ---
 
